@@ -4,6 +4,7 @@
  */
 package br.eti.luan.Fast_and_Furious.domain.model;
 
+import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
 import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
@@ -15,6 +16,7 @@ import java.math.BigDecimal;
  *
  * @author digma
  */
+@Entity
 public class Produto {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

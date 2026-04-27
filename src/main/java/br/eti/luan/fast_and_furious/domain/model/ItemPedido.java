@@ -4,6 +4,7 @@
  */
 package br.eti.luan.Fast_and_Furious.domain.model;
 
+import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
@@ -15,6 +16,7 @@ import java.math.BigDecimal;
  *
  * @author digma
  */
+@Entity
 public class ItemPedido {
     
     @Id
